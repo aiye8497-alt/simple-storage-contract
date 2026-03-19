@@ -1,7 +1,7 @@
 //SPDX-LICENSE-Identifier: MIT
 pragma solidity ^0.8.33;
 
-Import "forge-std/Script.sol";
+import "forge-std/Script.sol";
 import "../src/SimpleStorage.sol";
 
 contract DeploySimpleStorage is Script {

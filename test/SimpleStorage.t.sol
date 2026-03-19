@@ -12,11 +12,11 @@ contract SimpleStorageTest is Test {
     }
 
     function testSet(uint256 value) public {
-        uint256 value = storageContract.get();
+        uint256 value = bound(value, 0, type(uint256).max);
         simpleStorage.set(value);
         assertEq(value, simpleStorage.get(), "The stored value should match the set value");
     }
-    
+
     function testGet() public {
         uint256 value = 100;
         simpleStorage.set(value);
